@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+langchain
+langchain-groq
+langchain-community
+langchain-huggingface
+
+faiss-cpu
+transformers
+sentence-transformers
+pydantic
